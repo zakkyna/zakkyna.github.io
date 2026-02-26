@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { motion, useMotionValue, useSpring, useTransform, AnimatePresence } from 'framer-motion';
-import { Github, Linkedin, Mail, ExternalLink, Code2, Smartphone, Monitor, Sun, Moon, Menu, X, ZoomIn } from 'lucide-react';
+import { Github, Linkedin, ExternalLink, Code2, Smartphone, Monitor, Sun, Moon, Menu, X, ZoomIn } from 'lucide-react';
 
 // Project Data
 const webProjects = [
@@ -420,8 +420,8 @@ export default function App() {
             <p className="text-xl text-slate-400 mb-10 max-w-2xl mx-auto">
               I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions.
             </p>
-            <a href="mailto:contact@zakkyna.github.io" className="inline-flex items-center gap-3 px-8 py-4 bg-white text-slate-900 hover:bg-cyan-50 font-bold rounded-full transition-all text-lg">
-              <Mail className="w-5 h-5" /> Get in Touch
+            <a href="https://www.linkedin.com/in/zakky-nur-ali" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-3 px-8 py-4 bg-white text-slate-900 hover:bg-cyan-50 font-bold rounded-full transition-all text-lg">
+              <Linkedin className="w-5 h-5" /> Get in Touch
             </a>
           </motion.div>
         </div>
