@@ -1,2 +1,12 @@
+# Allow public search, including search assistants.
 User-agent: *
+Allow: /
+
+# Search and model training are separate where providers offer separate controls.
+# Google-Extended is bundled for some Gemini uses; preserve the prior opt-out.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
 Disallow: /
+
+Sitemap: https://zakkyna.github.io/sitemap.xml
