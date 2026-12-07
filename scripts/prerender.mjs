@@ -19,7 +19,8 @@ try {
   const marker = '<div id="root"></div>'
   if (!template.includes(marker)) throw new Error('Portfolio render root not found')
   const output = render()
-  if (!output.includes('Software Engineer') || !output.includes('Wartiket')) {
+  const visibleText = output.replace(/<[^>]+>/g, '')
+  if (!visibleText.includes('Software Engineer') || !visibleText.includes('Wartiket')) {
     throw new Error('Expected portfolio profile and gallery in generated HTML')
   }
   await writeFile(indexPath, template.replace(marker, () => '<div id="root">' + output + '</div>'))
